@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="assets/logo.png" alt="nitrotab logo" width="100"/>
+</div>
+
 # nitrotab
 get a beautiful and functional new tab page on any browser and on all your devices.
 

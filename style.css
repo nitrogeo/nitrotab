@@ -1,1 +1,128 @@
 @import "tailwindcss";
+
+/* local fonts! */
+@font-face {
+  font-family: 'Inter';
+  font-weight: 400;
+  src: url('assets/fonts/inter/Inter-Regular.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Inter';
+  font-weight: 400;
+  font-style: italic;
+  src: url('assets/fonts/inter/Inter-Italic.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Inter';
+  font-weight: 700;
+  font-style: bold;
+  src: url('assets/fonts/inter/Inter-Bold.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Instrument Sans';
+  font-weight: 400;
+  src: url('assets/fonts/instrument-sans/InstrumentSans-VariableFont_wdth,wght.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Instrument Sans';
+  font-weight: 400;
+  font-style: italic;
+  src: url('assets/fonts/instrument-sans/InstrumentSans-Italic-VariableFont_wdth,wght.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Instrument Serif';
+  font-weight: 400;
+  src: url('assets/fonts/instrument-serif/InstrumentSerif-Regular.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Instrument Serif';
+  font-weight: 400;
+  font-style: italic;
+  src: url('assets/fonts/instrument-serif/InstrumentSerif-Italic.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'Geist Serif';
+    font-weight: 400;
+    src: url('assets/fonts/geist-serif/GeistSerifVF.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'Geist Mono';
+    font-weight: 400;
+    src: url('assets/fonts/geist-mono/GeistMono-Regular.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'Geist Pixel';
+    font-weight: 400;
+    src: url('assets/fonts/geist-pixel/GeistPixel-Square.woff2') format('woff2');
+}
+
+/* vars! */
+:root {
+  /* catppuccin btw lol */
+
+  /* colors */
+  /* --bg: #24273a; */
+  --bg: linear-gradient(
+    /* to bottom, */
+    #6F8BA8,
+    #A6897D 50%,
+    #A37B70 75%,
+    #76595A 100%
+  );
+  /* --text: #f6f6f6; */
+  --text: #cad3f5;
+  --text2: #8bafd0;
+  --grey: #2a2926;
+  /* ========== */
+  --accent1: #4980FF;
+  --accent2: #F3ACE0;
+  /* changed 12.06.2026 btw; update in figma later */
+  --accent3 : #cd95f5;
+  --accent3b: #c6a0f6;
+  /* xxx more idk lol */
+  --accent4: #6fd596;
+  --accent5: #f9e2af;
+
+  
+  /* fonts */
+  --font-main: "Instrument Sans", sans-serif;
+  --font-serif: "Instrument Serif", serif;
+  --font-sans: "Inter", sans-serif;
+  --font-mono: "Geist Mono";
+  --font-pixel: "Geist Pixel";
+
+  --font-chill: "Knewave";
+  --font-wide: "Zalando Sans SemiExpanded";
+  --font-wider: "Zalando Sans Expanded";
+  --font-gserif: "Geist Serif";
+}
+
+
+/* page main */
+* {
+  box-sizing: border-box;
+  font-weight: normal; /* tmp fix for weird bolded intrument serif idk */
+}
+
+body {
+  font-family: var(--font-main);
+
+  /* cant use background-color bc a gradient is viewed by css as image and not a single color */
+  /* background-color: var(--bg); */
+
+  background: var(--bg);
+  /* color: var(--text); */
+
+  /* adding min height makes gradient fit viewport and not shrink to fit text width */
+  /* alr done with tailwind min-h-screen btw */
+  /* min-height: 100vh; */
+}

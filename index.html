@@ -2,13 +2,35 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/svg+xml" href="/assets/window.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>nitrotab</title>
     <link rel="stylesheet" href="/style.css" />
     <script type="module" src="/script.js"></script>
   </head>
   <body>
-    <h1>hi chat</h1>
+    <!-- "full height vertical flex container with vertical gap" -->
+    <main id="page-shell" class="min-h-screen flex flex-col items-center justify-center">
+      <div class="hero-tools">
+        <div class="top-widgets"></div>
+        <div class="action-bar">
+          <!-- technically an invisible placeholder so dont write anything in the form element directly for now -->
+           <!-- also omit the "action" attribute from the form that EMMET added for now bc dont have like backend form stuff setup lol -->
+          <!-- aria-placeholder is just for screen readers -->
+          
+          <!-- "form" is just wrapper for the input to allow submission *of* the input -->
+          <form id="action-form"> 
+            <input type="text" name="q" id="action-input" placeholder="Search or ask anything..."/> 
+            <!-- name is "q" bc thats what browsers do or smth idk -->
+          </form>
+        </div>
+      </div>
+      <div class="shortcuts">
+        <a href="https://www.youtube.com/feed/you">youtube</a>
+        <a href="https://docs.craft.do">craft</a>
+        <a href="https://chatgpt.com/">chatgpt</a>
+        <a href="https://www.figma.com/">figma</a>
+      </div>
+    </main>
   </body>
 </html>
