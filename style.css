@@ -65,19 +65,31 @@
     src: url('assets/fonts/geist-pixel/GeistPixel-Square.woff2') format('woff2');
 }
 
-/* vars! */
-:root {
-  /* catppuccin btw lol */
 
-  /* colors */
-  /* --bg: #24273a; */
-  --bg: linear-gradient(
+  @theme {
+  --color-bg: linear-gradient(
     /* to bottom, */
     #6F8BA8,
     #A6897D 50%,
     #A37B70 75%,
     #76595A 100%
   );
+  --color-element: #3F3F3FBF;
+  }
+
+  /* css if statement?! YOO!? -- "if the bg is an image (atually if `data-bg="image"` added to body manually or with javascript) then override the variable */
+
+
+/* vars! */
+:root {
+  /* catppuccin btw lol */
+
+  --bg-img: url("assets/art-valley.jpg");
+  --action-blend: overlay;
+
+  /* colors */
+  /* --bg: #24273a; */
+
   /* --text: #f6f6f6; */
   --text: #cad3f5;
   --text2: #8bafd0;
@@ -119,10 +131,23 @@ body {
   /* cant use background-color bc a gradient is viewed by css as image and not a single color */
   /* background-color: var(--bg); */
 
-  background: var(--bg);
+  background: var(--color-bg);
+  background-size: cover;
+  background-position: center; /* even in thin viewport it scales sides out and keeps img centered yay! so pretty lol */
+
   /* color: var(--text); */
 
   /* adding min height makes gradient fit viewport and not shrink to fit text width */
   /* alr done with tailwind min-h-screen btw */
   /* min-height: 100vh; */
 }
+
+
+  body[data-bg="image"] {
+    background-image: var(--bg-img);
+    --action-blend: normal;
+  }
+
+  #action-bar-blend {
+    mix-blend-mode: var(--action-blend);
+  }

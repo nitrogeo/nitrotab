@@ -8,24 +8,29 @@
     <link rel="stylesheet" href="/style.css" />
     <script type="module" src="/script.js"></script>
   </head>
-  <body>
+  <body data-bg="image">
     <!-- "full height vertical flex container with vertical gap" -->
     <main id="page-shell" class="min-h-screen flex flex-col items-center justify-center">
-      <div class="hero-tools">
+      <div class="hero-tools w-full max-w-2xl">
         <div class="top-widgets"></div>
-        <div class="action-bar">
+        <!-- `[var(--css-var)]` IS V3 SYNTAX NOT V4. // nvm doesnt work for mix-blend-x anyway bc doenst accept arbitrary values... -->
+        <div id="action-bar-blend">
+          <div id="action-bar" class="w-full max-w-2xl p-6 pb-14 rounded-3xl bg-element shadow-lg text-white outline-none backdrop-blur-md">
           <!-- technically an invisible placeholder so dont write anything in the form element directly for now -->
            <!-- also omit the "action" attribute from the form that EMMET added for now bc dont have like backend form stuff setup lol -->
           <!-- aria-placeholder is just for screen readers -->
           
           <!-- "form" is just wrapper for the input to allow submission *of* the input -->
-          <form id="action-form"> 
-            <input type="text" name="q" id="action-input" placeholder="Search or ask anything..."/> 
-            <!-- name is "q" bc thats what browsers do or smth idk -->
-          </form>
+            <form id="action-form"> 
+              <input type="text" name="q" id="action-input" placeholder="Search or ask anything..." class="w-full bg-transparent text-white outline-none text-lg py-2"/>
+              <!-- name is "q" bc thats what browsers do or smth idk -->
+              <!-- taller input with padding for better ux btw -->
+            </form>
+          </div>
         </div>
       </div>
-      <div class="shortcuts">
+      <!-- aspect-square rounded-2xl items-center justify-center bg-element -->
+      <div id="shortcuts" class="w-full max-w-2xl grid grid-cols-7 gap-4">
         <a href="https://www.youtube.com/feed/you">youtube</a>
         <a href="https://docs.craft.do">craft</a>
         <a href="https://chatgpt.com/">chatgpt</a>
