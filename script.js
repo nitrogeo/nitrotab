@@ -58,12 +58,28 @@ shortcuts.forEach((shortcut) => {
 
     // sets more html man idk ,,, yea it puts the html directly into the element
     // this for the favicon box btw
-    sitecut.innerHTML = `
-        <div class="tile-box">
-            <img src="${shortcut.icon}" alt="${shortcut.name}" />
-        </div>
-        <span>${shortcut.name}</span>
-    `;
+    //sitecut.innerHTML = `
+    //    <div class="tile-box">
+    //        <img src="${shortcut.icon}" alt="${shortcut.name}" />
+    //    </div>
+    //    <span>${shortcut.name}</span>
+    //`;
+
+    // firefox doesnt like html injection so here
+    const box = document.createElement("div");
+    box.className = "tile-box";
+
+    const icon = document.createElement("img");
+    icon.src = shortcut.icon;
+    icon.alt = shortcut.name;
+
+    const label = document.createElement("span");
+    label.textContent = shortcut.name;
+
+    box.appendChild(icon);
+    sitecut.append(box, label);
+
+    
 
     // send "assembled element" from "assembly line" to html
     gridContainer.appendChild(sitecut);

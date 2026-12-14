@@ -84,7 +84,7 @@
 :root {
   /* catppuccin btw lol */
 
-  --bg-img: url("assets/art-valley.jpg");
+  --bg-img: url("/assets/art-valley.jpg");
   --action-blend: overlay;
 
   /* colors */
@@ -144,6 +144,7 @@ body {
 
 
   body[data-bg="image"] {
+    background-color: #1e1e1e;
     background-image: var(--bg-img);
     --action-blend: normal;
   }

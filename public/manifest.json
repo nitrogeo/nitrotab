@@ -1,0 +1,28 @@
+{
+  "name": "nitrotab",
+  "version": "0.1.0",
+  "manifest_version": 3,
+  "description": "a custom new tab page for any search engine.",
+  "icons": {
+    "16": "assets/logo-16.png",
+    "32": "assets/logo-32.png",
+    "48": "assets/logo-48.png",
+    "128": "assets/logo-128.png"  },
+
+  "permissions": [
+    "search"
+  ],
+
+  "chrome_url_overrides": {
+    "newtab": "index.html"
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "@nitrotab.nitroxhq",
+      "strict_min_version": "142.0",
+      "data_collection_permissions": {
+        "required": ["none"]
+      }
+    }
+  }
+}
