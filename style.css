@@ -151,3 +151,45 @@ body {
   #action-bar-blend {
     mix-blend-mode: var(--action-blend);
   }
+
+  /* makes all shortcut-links have this stuff */
+  #shortcuts a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.2rem;
+
+    /* link color */
+    color: var(--color-bg);
+    text-decoration: none;
+  }
+  #shortcuts a .tile-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    aspect-ratio: 1/1;
+    border-radius: 1rem;
+    background-color: var(--color-element);
+    
+    /* does this rlly do blur?!? */
+    backdrop-filter: blur(12px); 
+
+    /* sets animation settings */
+    transition: scale 0.13s ease;
+    width: 100%;
+
+    /* hand cursor on hover lol - and can be either on .title-box or .title-box:hover */
+    cursor: pointer;
+  }
+  #shortcuts img {
+    width: 65%;
+  }
+  #shortcuts a .tile-box:hover {
+    scale: 1.15;
+  }
+
+
+  

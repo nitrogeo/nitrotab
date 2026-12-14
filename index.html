@@ -10,7 +10,8 @@
   </head>
   <body data-bg="image">
     <!-- "full height vertical flex container with vertical gap" -->
-    <main id="page-shell" class="min-h-screen flex flex-col items-center justify-center">
+     <!-- gap-8 adds gap under bar for shortcuts -->
+    <main id="page-shell" class="min-h-screen flex flex-col items-center justify-center gap-8">
       <div class="hero-tools w-full max-w-2xl">
         <div class="top-widgets"></div>
         <!-- `[var(--css-var)]` IS V3 SYNTAX NOT V4. // nvm doesnt work for mix-blend-x anyway bc doenst accept arbitrary values... -->
@@ -22,7 +23,10 @@
           
           <!-- "form" is just wrapper for the input to allow submission *of* the input -->
             <form id="action-form"> 
-              <input type="text" name="q" id="action-input" placeholder="Search or ask anything..." class="w-full bg-transparent text-white outline-none text-lg py-2"/>
+              <span>
+                <img src="assets/search.svg" alt="">
+                <input type="text" name="q" id="action-input" placeholder="Search or ask anything..." class="w-full bg-transparent text-white outline-none text-lg py-2"/>
+              </span>
               <!-- name is "q" bc thats what browsers do or smth idk -->
               <!-- taller input with padding for better ux btw -->
             </form>
@@ -30,12 +34,8 @@
         </div>
       </div>
       <!-- aspect-square rounded-2xl items-center justify-center bg-element -->
-      <div id="shortcuts" class="w-full max-w-2xl grid grid-cols-7 gap-4">
-        <a href="https://www.youtube.com/feed/you">youtube</a>
-        <a href="https://docs.craft.do">craft</a>
-        <a href="https://chatgpt.com/">chatgpt</a>
-        <a href="https://www.figma.com/">figma</a>
-      </div>
+       <!-- empty so js can add links dynamically like assembly line! -->
+      <div id="shortcuts" class="w-full max-w-2xl grid grid-cols-7 gap-4"></div>
     </main>
   </body>
 </html>

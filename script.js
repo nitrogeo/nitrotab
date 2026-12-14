@@ -10,5 +10,42 @@ actionForm.addEventListener("submit", (event) => { // on form submit...
     if (typeQuery === "") { // if empty input
         return; // exits i guess and doesnt send the empty input
     }
-    window.Location.href = "https://google.com/search?q=](https://google.com/search?q=)" const encodedQuery = encodeURIComponent(typeQuery);
+    // variable to store the "typed query" + encode as the+quick+brown+fox ig
+    const encodedQuery = encodeURIComponent(typeQuery);
+    // real redirect to google/search engine
+    window.location.href = "https://google.com/search?q=" + encodedQuery;
 })
+
+
+// OK REAL auto-assembly-line-RENDERING OF SHORTCUT FAVICONS FROM JS ARRAY!!!
+const shortcuts = [
+    {name: "youtube", url: "https://www.youtube.com/feed/you", icon: "https://www.google.com/s2/favicons?sz=64&domain=youtube.com"},
+    {name: "craft", url: "https://docs.craft.do", icon: "https://www.google.com/s2/favicons?sz=64&domain=craft.do"},
+    {name: "chatgpt", url: "https://chatgpt.com", icon: "https://www.google.com/s2/favicons?sz=64&domain=chatgpt.com"},
+    {name: "figma", url: "https://figma.com", icon: "https://www.google.com/s2/favicons?sz=64&domain=figma.com"},
+];
+
+// get grid from html
+const gridContainer = document.getElementById("shortcuts");
+// LOOP OVER THE ARRAY! and add items idk
+shortcuts.forEach((shortcut) => {
+    // make new "a"=link elemnet in the html? that can be addressed by the "cut" variable name
+    const sitecut = document.createElement("a")
+    
+    // gets url property from each
+    sitecut.href = shortcut.url;
+    sitecut.className = "??? site-tile"
+
+    // sets more html man idk ,,, yea it puts the html directly into the element
+    // this for the favicon box btw
+    sitecut.innerHTML = `
+        <div class="tile-box">
+            <img src="${shortcut.icon}" alt="${shortcut.name}" />
+        </div>
+        <span>${shortcut.name}</span>
+    `;
+
+    // send "assembled element" from "assembly line" to html
+    gridContainer.appendChild(sitecut);
+})
+
