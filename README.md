@@ -26,6 +26,22 @@ this project is both
 ## installation
 coming soon to the Mozilla Web Store. the chromium version will most likely have to be sideloaded until i can get a Chrome Web Store liscence (hopefully/probably from Hack Club).
 
+### steps
+first download and unzip the extension zip file from Releases, then follow these steps:
+
+firefox-based browsers:
+1. open `about:debugging`
+2. click "This Firefox"
+3. click "Load Temporary Add-On"
+4. select the manifest.json in the unzipped nitrotab folder
+> to install unsigned extensions in firefox, disable `xpinstall.signatures.required` in `about:config`
+
+chromium browsers:
+1. open `chrome://extensions`
+2. turn on "Developer Mode" in the top-right cornder
+3. click "Load Unpacked"
+4. select the manifest.json in the unzipped nitrotab folder
+
 ## ai disclosure
 
 i used ai on:
