@@ -152,6 +152,14 @@ body {
     mix-blend-mode: var(--action-blend);
   }
 
+  #action-form img {
+    opacity: 0.55;
+    transition: opacity 0.25s ease;
+  }
+  #action-form:focus-within img {
+    opacity: 1.20;
+  }
+
   /* makes all shortcut-links have this stuff */
   #shortcuts a {
     display: flex;
@@ -184,12 +192,14 @@ body {
     /* hand cursor on hover lol - and can be either on .title-box or .title-box:hover */
     cursor: pointer;
   }
-  #shortcuts img {
+  #shortcuts a .tile-box img {
     width: 65%;
+    border-radius: 0.65rem;
+    /* clips stuff out of bounds idk if necessary but just in case ig lol ("best practice"?? idk) */
+    overflow: hidden; 
   }
   #shortcuts a .tile-box:hover {
     scale: 1.15;
   }
 
 
-  

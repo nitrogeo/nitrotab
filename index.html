@@ -15,18 +15,20 @@
       <div class="hero-tools w-full max-w-2xl">
         <div class="top-widgets"></div>
         <!-- `[var(--css-var)]` IS V3 SYNTAX NOT V4. // nvm doesnt work for mix-blend-x anyway bc doenst accept arbitrary values... -->
+         <!-- cursor-text swithces cursor to i-beam when hovering anywhere on the action bar -->
         <div id="action-bar-blend">
-          <div id="action-bar" class="w-full max-w-2xl p-6 pb-14 rounded-3xl bg-element shadow-lg text-white outline-none backdrop-blur-md">
+          <div id="action-bar" class="w-full max-w-2xl p-6 pb-14 rounded-3xl bg-element shadow-lg text-white outline-none backdrop-blur-md cursor-text">
           <!-- technically an invisible placeholder so dont write anything in the form element directly for now -->
            <!-- also omit the "action" attribute from the form that EMMET added for now bc dont have like backend form stuff setup lol -->
           <!-- aria-placeholder is just for screen readers -->
           
           <!-- "form" is just wrapper for the input to allow submission *of* the input -->
-            <form id="action-form"> 
-              <span>
-                <img src="assets/search.svg" alt="">
+          <!-- lets icon and text sit on same line! -->
+          <!-- leaving autocomplete on so u can draft stuff like i do lol -->
+            <form id="action-form" class="flex items-center gap-3" autocomplete="on"> 
+                <!-- never "squishes" -->
+                <img src="assets/search.svg" alt="" id="search-icon" class="shrink-0">
                 <input type="text" name="q" id="action-input" placeholder="Search or ask anything..." class="w-full bg-transparent text-white outline-none text-lg py-2"/>
-              </span>
               <!-- name is "q" bc thats what browsers do or smth idk -->
               <!-- taller input with padding for better ux btw -->
             </form>

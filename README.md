@@ -6,7 +6,9 @@
 get a beautiful and functional new tab page on any browser and on all your devices.
 
 ## why?
-this project is both 1) a good way for me to learn webdev and 2) a tool that can grow into a proper "nitrox-level" tool that fixes the problems with other new tab tools (bloat, paywalling, gui lmitations, etc).
+this project is both 
+1) a good way for me to learn webdev, and,,,
+2) a tool that can grow into a proper "nitrox-level" tool that fixes the problems with other new tab tools (bloat, paywalling, gui lmitations, etc).
 
 ## features 
 (part 1)
@@ -24,3 +26,11 @@ this project is both 1) a good way for me to learn webdev and 2) a tool that can
 ## installation
 coming soon to the Mozilla Web Store. the chromium version will most likely have to be sideloaded until i can get a Chrome Web Store liscence (hopefully/probably from Hack Club).
 
+## ai disclosure
+
+i used ai on:
+
+- some minor tab completion
+- used it like a tutor for mapping the css stuff i alr know most of to tailwind classes + tutoring with javascript-specific syntax; i alr know java whiched helped too
+
+also googled some css stuff as reference like MDN web docs and the ai overview's summaries of js docs 
