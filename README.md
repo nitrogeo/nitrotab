@@ -40,7 +40,7 @@ first download and unzip the extension zip file from Releases, then follow these
 firefox-based browsers:
 1. open `about:debugging`
 2. click "This Firefox"
-3. click "Load Temporary Add-On"
+3. click "Load Temporary Add-Ontes"
 4. select the manifest.json in the unzipped nitrotab folder
 > to install unsigned extensions in firefox, disable `xpinstall.signatures.required` in `about:config`
 
